@@ -35,3 +35,6 @@
  - Statistics and progress visualization
  - Study recommendations based on errors
  - Full exam simulation
+
+<img width="1920" height="905" alt="image" src="https://github.com/user-attachments/assets/544147a9-a8d6-4414-8a79-f1caff6ff2ea" />
+
